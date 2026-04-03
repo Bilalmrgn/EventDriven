@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>YourProjectName.Services.StockService.Persistence</AssemblyName>
+    <RootNamespace>YourProjectName.Services.StockService.Persistence</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MassTransit.RabbitMQ" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\BuildingBlocks\BackgroundJobs\YourProjectName.BuildingBlocks.BackgroundJobs.Quartz\YourProjectName.BuildingBlocks.BackgroundJobs.Quartz.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\Database\YourProjectName.BuildingBlocks.Database.PostgreSQL\YourProjectName.BuildingBlocks.Database.PostgreSQL.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\Layers\Infrastructure\YourProjectName.BuildingBlocks.Persistence\YourProjectName.BuildingBlocks.Persistence.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\MessageBrokers\YourProjectName.BuildingBlocks.MessageBrokers.Base\YourProjectName.BuildingBlocks.MessageBrokers.Base.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\MessageBrokers\YourProjectName.BuildingBlocks.MessageBrokers.MassTransit.EntityFrameworkCore\YourProjectName.BuildingBlocks.MessageBrokers.MassTransit.EntityFrameworkCore.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\MessageBrokers\YourProjectName.BuildingBlocks.MessageBrokers.MassTransit\YourProjectName.BuildingBlocks.MessageBrokers.MassTransit.csproj" />
+		<ProjectReference Include="..\..\..\Host\YourProjectName.Services.Info\YourProjectName.Services.Info.csproj" />
+
+		<ProjectReference Include="..\YourProjectName.Services.StockService.Domain\YourProjectName.Services.StockService.Domain.csproj" />
+		<ProjectReference Include="..\YourProjectName.Services.StockService.Application\YourProjectName.Services.StockService.Application.csproj" />
+	</ItemGroup>
+
+</Project>

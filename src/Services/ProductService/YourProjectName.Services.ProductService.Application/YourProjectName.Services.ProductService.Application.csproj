@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="MassTransit" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\Contracts\YourProjectName.BuildingBlocks.Contracts.Shared\YourProjectName.BuildingBlocks.Contracts.Shared.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\Layers\Application\YourProjectName.BuildingBlocks.Application\YourProjectName.BuildingBlocks.Application.csproj" />
+    <ProjectReference Include="..\YourProjectName.Services.ProductService.Domain\YourProjectName.Services.ProductService.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

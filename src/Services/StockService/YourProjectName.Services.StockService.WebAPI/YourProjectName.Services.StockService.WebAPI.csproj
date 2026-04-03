@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<NoWarn>IDE0008;S6966</NoWarn>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Carter" />
+		<PackageReference Include="MassTransit" />
+		<PackageReference Include="MediatR" />
+		<PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+		  <PrivateAssets>all</PrivateAssets>
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\BuildingBlocks\Database\YourProjectName.BuildingBlocks.Database.Migrator\YourProjectName.BuildingBlocks.Database.Migrator.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\Layers\Presentation\YourProjectName.BuildingBlocks.Presentation\YourProjectName.BuildingBlocks.Presentation.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\OpenTelemetry\YourProjectName.BuildingBlocks.OpenTelemetry.Base\YourProjectName.BuildingBlocks.OpenTelemetry.Base.csproj" />
+		<ProjectReference Include="..\..\..\Host\YourProjectName.Services.Info\YourProjectName.Services.Info.csproj" />
+
+		<ProjectReference Include="..\YourProjectName.Services.StockService.Application\YourProjectName.Services.StockService.Application.csproj" />
+		<ProjectReference Include="..\YourProjectName.Services.StockService.Persistence\YourProjectName.Services.StockService.Persistence.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Folder Include="Controllers\" />
+	</ItemGroup>
+
+</Project>

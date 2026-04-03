@@ -1,0 +1,8 @@
+﻿C:\Users\Bilalmrgn\YourProjectName\source\src\Services\ProductService\YourProjectName.Services.ProductService.Application\Products\v1\Commands\Create\ProductCreateCommandHandler.cs(23,9): error IDE0008: Var' yerine a├ğ─▒k t├╝r kullan (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/style-rules/ide0008) [C:\Users\Bilalmrgn\YourProjectName\source\src\Services\ProductService\YourProjectName.Services.ProductService.Application\YourProjectName.Services.ProductService.Application.csproj]
+C:\Users\Bilalmrgn\YourProjectName\source\src\Services\StockService\YourProjectName.Services.CategoryService.WebAPI\Controllers\WeatherForecastController.cs(22,24): error CS0246: 'WeatherForecast' t├╝r├╝ veya ad alan─▒ ad─▒ bulunamad─▒ (bir using y├Ânergeniz veya derleme ba┼şvurunuz mu eksik?) [C:\Users\Bilalmrgn\YourProjectName\source\src\Services\StockService\YourProjectName.Services.CategoryService.WebAPI\YourProjectName.Services.StockService.WebAPI.csproj]
+
+Olu┼şturma BA┼ŞARISIZ OLDU.
+    0 Uyar─▒
+    2 Hata
+
+Ge├ğen S├╝re 00:00:08.82

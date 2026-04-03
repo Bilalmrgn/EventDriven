@@ -1,0 +1,32 @@
+using System;
+using Microsoft.EntityFrameworkCore.Migrations;
+
+#nullable disable
+
+namespace YourProjectName.Services.StockService.Persistence.Migrations;
+
+/// <inheritdoc />
+public partial class InitialCreate : Migration
+{
+    /// <inheritdoc />
+    protected override void Up(MigrationBuilder migrationBuilder)
+    {
+        migrationBuilder.CreateTable(
+            name: "Stocks",
+            columns: table => new
+            {
+                StockId = table.Column<Guid>(type: "uuid", nullable: false),
+                ProductId = table.Column<Guid>(type: "uuid", nullable: false),
+                Quantity = table.Column<int>(type: "integer", nullable: false)
+            },
+            constraints: table => table.PrimaryKey("PK_Stocks", x => x.StockId));
+
+    }
+
+    /// <inheritdoc />
+    protected override void Down(MigrationBuilder migrationBuilder)
+    {
+        migrationBuilder.DropTable(
+            name: "Stocks");
+    }
+}

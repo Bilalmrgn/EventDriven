@@ -1,0 +1,184 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Microsoft (R) Visual C# Derleyicisi",
+        "version": "4.14.0.0",
+        "fileVersion": "4.14.0-3.26064.1 (450493a9)",
+        "semanticVersion": "4.14.0",
+        "language": "tr-TR"
+      },
+      "results": [
+        {
+          "ruleId": "CA2016",
+          "level": "error",
+          "message": "'cancellationToken' parametresini 'Invoke' metoduna iletin veya kasıtlı olarak belirteci yaymadığını açıkça belirtmek için 'CancellationToken.None' içinde geçirin",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/Bilalmrgn/YourProjectName/source/src/BuildingBlocks/Layers/Application/YourProjectName.BuildingBlocks.Application/PipelineBehaviors/LoggingBegaviors.cs",
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 36,
+                  "endLine": 18,
+                  "endColumn": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "customProperties": {
+              "ArgumentName": "cancellationToken",
+              "ParameterName": null,
+              "ShouldFix": "1"
+            }
+          }
+        },
+        {
+          "ruleId": "CA2016",
+          "level": "error",
+          "message": "'cancellationToken' parametresini 'Invoke' metoduna iletin veya kasıtlı olarak belirteci yaymadığını açıkça belirtmek için 'CancellationToken.None' içinde geçirin",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/Bilalmrgn/YourProjectName/source/src/BuildingBlocks/Layers/Application/YourProjectName.BuildingBlocks.Application/PipelineBehaviors/TransactionScopeBehavior.cs",
+                "region": {
+                  "startLine": 12,
+                  "startColumn": 36,
+                  "endLine": 12,
+                  "endColumn": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "customProperties": {
+              "ArgumentName": "cancellationToken",
+              "ParameterName": null,
+              "ShouldFix": "1"
+            }
+          }
+        },
+        {
+          "ruleId": "CA2016",
+          "level": "error",
+          "message": "'cancellationToken' parametresini 'Invoke' metoduna iletin veya kasıtlı olarak belirteci yaymadığını açıkça belirtmek için 'CancellationToken.None' içinde geçirin",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/Bilalmrgn/YourProjectName/source/src/BuildingBlocks/Layers/Application/YourProjectName.BuildingBlocks.Application/PipelineBehaviors/CachingBehavior.cs",
+                "region": {
+                  "startLine": 17,
+                  "startColumn": 26,
+                  "endLine": 17,
+                  "endColumn": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "customProperties": {
+              "ArgumentName": "cancellationToken",
+              "ParameterName": null,
+              "ShouldFix": "1"
+            }
+          }
+        },
+        {
+          "ruleId": "CA2016",
+          "level": "error",
+          "message": "'cancellationToken' parametresini 'Invoke' metoduna iletin veya kasıtlı olarak belirteci yaymadığını açıkça belirtmek için 'CancellationToken.None' içinde geçirin",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/Bilalmrgn/YourProjectName/source/src/BuildingBlocks/Layers/Application/YourProjectName.BuildingBlocks.Application/PipelineBehaviors/CachingBehavior.cs",
+                "region": {
+                  "startLine": 25,
+                  "startColumn": 34,
+                  "endLine": 25,
+                  "endColumn": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "customProperties": {
+              "ArgumentName": "cancellationToken",
+              "ParameterName": null,
+              "ShouldFix": "1"
+            }
+          }
+        },
+        {
+          "ruleId": "CA2016",
+          "level": "error",
+          "message": "'cancellationToken' parametresini 'Invoke' metoduna iletin veya kasıtlı olarak belirteci yaymadığını açıkça belirtmek için 'CancellationToken.None' içinde geçirin",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/Bilalmrgn/YourProjectName/source/src/BuildingBlocks/Layers/Application/YourProjectName.BuildingBlocks.Application/PipelineBehaviors/ValidationBehavior.cs",
+                "region": {
+                  "startLine": 21,
+                  "startColumn": 26,
+                  "endLine": 21,
+                  "endColumn": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "customProperties": {
+              "ArgumentName": "cancellationToken",
+              "ParameterName": null,
+              "ShouldFix": "1"
+            }
+          }
+        },
+        {
+          "ruleId": "CA2016",
+          "level": "error",
+          "message": "'cancellationToken' parametresini 'Invoke' metoduna iletin veya kasıtlı olarak belirteci yaymadığını açıkça belirtmek için 'CancellationToken.None' içinde geçirin",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/Bilalmrgn/YourProjectName/source/src/BuildingBlocks/Layers/Application/YourProjectName.BuildingBlocks.Application/PipelineBehaviors/ValidationBehavior.cs",
+                "region": {
+                  "startLine": 33,
+                  "startColumn": 26,
+                  "endLine": 33,
+                  "endColumn": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "customProperties": {
+              "ArgumentName": "cancellationToken",
+              "ParameterName": null,
+              "ShouldFix": "1"
+            }
+          }
+        }
+      ],
+      "rules": {
+        "CA2016": {
+          "id": "CA2016",
+          "shortDescription": "'CancellationToken' parametresini metotlara ilet",
+          "fullDescription": "İşlem iptali bildirimlerinin doğru yayılmasını sağlamak için 'CancellationToken' parametresini metotlara iletin veya belirtecin kasıtlı olarak yayılmayacağını belirtmek için 'CancellationToken.None' ifadesini açıkça geçirin.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2016",
+          "properties": {
+            "category": "Reliability",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

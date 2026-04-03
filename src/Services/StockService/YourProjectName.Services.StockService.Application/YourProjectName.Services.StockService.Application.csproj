@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MassTransit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\Contracts\YourProjectName.BuildingBlocks.Contracts.Shared\YourProjectName.BuildingBlocks.Contracts.Shared.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\Layers\Application\YourProjectName.BuildingBlocks.Application\YourProjectName.BuildingBlocks.Application.csproj" />
+    <ProjectReference Include="..\YourProjectName.Services.StockService.Domain\YourProjectName.Services.StockService.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

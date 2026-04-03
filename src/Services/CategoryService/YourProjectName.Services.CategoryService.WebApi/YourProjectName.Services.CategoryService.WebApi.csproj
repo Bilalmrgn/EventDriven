@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+	<ItemGroup>
+		<PackageReference Include="Carter" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\BuildingBlocks\Database\YourProjectName.BuildingBlocks.Database.Migrator\YourProjectName.BuildingBlocks.Database.Migrator.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\Layers\Presentation\YourProjectName.BuildingBlocks.Presentation\YourProjectName.BuildingBlocks.Presentation.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\OpenTelemetry\YourProjectName.BuildingBlocks.OpenTelemetry.Base\YourProjectName.BuildingBlocks.OpenTelemetry.Base.csproj" />
+		<ProjectReference Include="..\YourProjectName.Services.CategoryService.Persistence\YourProjectName.Services.CategoryService.Persistence.csproj" />
+	</ItemGroup>
+</Project>

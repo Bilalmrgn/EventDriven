@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\BuildingBlocks\BackgroundJobs\YourProjectName.BuildingBlocks.BackgroundJobs.Quartz\YourProjectName.BuildingBlocks.BackgroundJobs.Quartz.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\Caching\YourProjectName.BuildingBlocks.Caching.Redis\YourProjectName.BuildingBlocks.Caching.Redis.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\Database\YourProjectName.BuildingBlocks.Database.PostgreSQL\YourProjectName.BuildingBlocks.Database.PostgreSQL.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\Layers\Infrastructure\YourProjectName.BuildingBlocks.Persistence\YourProjectName.BuildingBlocks.Persistence.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\MessageBrokers\YourProjectName.BuildingBlocks.MessageBrokers.MassTransit\YourProjectName.BuildingBlocks.MessageBrokers.MassTransit.csproj" />
+		<ProjectReference Include="..\..\..\Host\YourProjectName.Services.Info\YourProjectName.Services.Info.csproj" />
+		<ProjectReference Include="..\YourProjectName.Services.ProductService.Application\YourProjectName.Services.ProductService.Application.csproj" />
+		<ProjectReference Include="..\YourProjectName.Services.ProductService.Domain\YourProjectName.Services.ProductService.Domain.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+	  <PackageReference Include="MassTransit.RabbitMQ" />
+	</ItemGroup>
+</Project>

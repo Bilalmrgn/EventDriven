@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\Caching\YourProjectName.BuildingBlocks.Caching.Base\YourProjectName.BuildingBlocks.Caching.Base.csproj" />
+		<ProjectReference Include="..\..\Domain\YourProjectName.BuildingBlocks.Domain\YourProjectName.BuildingBlocks.Domain.csproj" />
+		<ProjectReference Include="..\YourProjectName.BuildingBlocks.Application.Shared\YourProjectName.BuildingBlocks.Application.Shared.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="FluentValidation.DependencyInjectionExtensions"/>
+		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions"/>
+		<PackageReference Include="MediatR"  />
+	</ItemGroup>
+</Project>
